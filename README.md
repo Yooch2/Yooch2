@@ -19,6 +19,20 @@ Python·Django 기반 웹 서비스와 Go 네트워크 서버를 학습하고 �
 | GPU 전사 작업을 별도 프로세스로 분리해 스레드 충돌 대응 | [#28](https://github.com/cocoa030722/AdvancedProjectLab-04/pull/28) |
 | AI 추출 실패 시 데모 결정이 저장되는 문제 수정 | [#71](https://github.com/cocoa030722/AdvancedProjectLab-04/pull/71) |
 
+## 돌봄수첩 (CareServiceNote)
+
+방문요양 요양보호사가 방문 직후 남긴 1분 음성 기록을 AI가 수급자의 말씀·관찰·다음 확인으로 정리하고, 요양보호사가 확인해 확정한 기록을 담당자 인계와 보호자 공유로 이어 주는 서비스입니다. 입학 연수 Term Project로 진행했습니다.
+
+- AI는 초안만 만들고 사람이 확정하도록 했습니다. 항목마다 근거 구절을 달아 서버가 전사문에서 실제로 찾아 검증하고, 근거가 없는 값은 버립니다.
+- 위험 판단은 AI에 맡기지 않고, 확정된 값에 서버 규칙을 적용했습니다(7일 안에 같은 부위 두 번, 식사량 2단계 감소). 규칙은 CI의 평가 시나리오로 고정했습니다.
+- 역할 5종과 엔드포인트 조합을 표로 테스트해, 표에 없는 API가 생기면 테스트가 실패하도록 했습니다.
+- 건강정보 동의가 없으면 녹음과 AI 처리를 막고, 음성·사진을 암호화해 저장한 뒤 보관 기간이 지나면 지우도록 했습니다. 전사문의 연락처·주민번호 형태는 AI에 넘기기 전에 가립니다.
+- 가상 시나리오 평가셋으로 모델 출력을 반복 측정하고, 평가에서 찾은 문제를 고친 뒤 다시 측정했습니다(holdout으로 평가셋 과적합을 확인했습니다).
+
+FastAPI · Next.js · TypeScript · PostgreSQL · Docker Compose · GitHub Actions를 사용했고, 설계 문서와 결정 이유를 단계별 PR에 남겼습니다. 모든 데이터는 가상입니다.
+
+[저장소](https://github.com/Yooch2/CareServiceNote) · [단계별 PR](https://github.com/Yooch2/CareServiceNote/pulls?q=is%3Apr)
+
 ## Mermaid 오픈소스 기여
 
 다이어그램 렌더링 버그를 재현하고 원인을 분석해 공식 저장소에 수정 PR을 제출했습니다.
