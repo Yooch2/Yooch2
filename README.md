@@ -183,7 +183,9 @@
 
 ---
 
-## 🌱 학습 기록
+## 🌱 학습 기록 — 코디세이 AI/SW 도구학습
+
+6개월 과정에서 미션별로 만들고 기록한 것들입니다.
 
 | 저장소 | 내용 |
 | --- | --- |
@@ -198,10 +200,3 @@
 | [codyssey-mission2](https://github.com/Yooch2/codyssey-mission2) | 콘솔 퀴즈 게임 — 객체 지향 설계, 입력 검증, JSON 상태 저장 |
 | [mission1](https://github.com/Yooch2/mission1) | Docker 개발 환경 실습 — nginx 컨테이너, 포트 매핑, 바인드 마운트와 볼륨 |
 
----
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7aa2f7,50:414868,100:1a1b27&height=120&section=footer" width="100%" />
-
-</div>
