@@ -196,7 +196,17 @@
 | [m3-3-ai-commit-helper](https://github.com/Yooch2/m3-3-ai-commit-helper) | Git 변경 사항으로 커밋 메시지와 PR 초안을 생성하는 CLI |
 | [m4-1-linux-permissions](https://github.com/Yooch2/m4-1-linux-permissions) | 리눅스 계정·그룹과 파일 권한 점검 |
 | [m4-2-server-lockdown](https://github.com/Yooch2/m4-2-server-lockdown) | SSH 포트 변경, 방화벽, 역할 계정, 디렉토리 권한 문단속 |
+| [m4-3-server-monitoring](https://github.com/Yooch2/m4-3-server-monitoring) | 서버가 스스로 상태를 점검하게 만든 셸 스크립트 — 프로세스·포트·방화벽·자원 점검, cron 자동 실행, 로그 회전 |
 | [codyssey-mission3](https://github.com/Yooch2/codyssey-mission3) | MAC 연산 기반 Mini NPU 시뮬레이터 — 행렬 연산 방식별 성능 비교 |
 | [codyssey-mission2](https://github.com/Yooch2/codyssey-mission2) | 콘솔 퀴즈 게임 — 객체 지향 설계, 입력 검증, JSON 상태 저장 |
 | [mission1](https://github.com/Yooch2/mission1) | Docker 개발 환경 실습 — nginx 컨테이너, 포트 매핑, 바인드 마운트와 볼륨 |
 
+<sub>그 전 기록 — 2023년 Java 기초와 Git 연습은 [basic1](https://github.com/Yooch2/basic1) · [basic3](https://github.com/Yooch2/basic3) · [Hello](https://github.com/Yooch2/Hello) · [branch_demo](https://github.com/Yooch2/branch_demo) · [merge-demo](https://github.com/Yooch2/merge-demo) 에 남아 있습니다 (보관 처리).</sub>
+
+---
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Yooch2/Yooch2/main/assets/footer.svg" width="100%" alt="저장소를 먹으며 자라는 중" />
+
+</div>
