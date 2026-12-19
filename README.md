@@ -68,7 +68,7 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Yooch2&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=tokyonight&title_color=7aa2f7&icon_color=7aa2f7" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Yooch2&show_icons=true&count_private=true&hide_border=true&theme=tokyonight&title_color=7aa2f7&icon_color=7aa2f7" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yooch2&layout=compact&langs_count=8&hide_border=true&theme=tokyonight&title_color=7aa2f7" />
 
 <img src="https://streak-stats.demolab.com/?user=Yooch2&theme=tokyonight&hide_border=true&date_format=Y.%20n.%20j&background=1A1B27&ring=7AA2F7&fire=7AA2F7&currStreakLabel=7AA2F7" height="180" />
