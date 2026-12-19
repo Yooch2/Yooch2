@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:414868,100:7aa2f7&height=200&section=header&text=Changhee%20Yoo&fontSize=50&fontColor=ffffff&fontAlignY=35&desc=Backend%20%C2%B7%20Cloud%20%C2%B7%20%EB%AC%B4%EB%84%88%EC%A7%80%EB%8A%94%20%EC%A7%80%EC%A0%90%EC%9D%84%20%EC%B0%BE%EC%95%84%20%EA%B3%A0%EC%B9%98%EB%8A%94%20%EC%82%AC%EB%9E%8C&descSize=16&descAlignY=58" width="100%" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3200&pause=900&color=7AA2F7&center=true&vCenter=true&width=700&lines=%EA%B8%B0%EB%8A%A5%EC%9D%84+%EB%A7%8C%EB%93%A0+%EB%92%A4%2C+%EC%8B%A4%EC%A0%9C%EB%A1%9C+%EA%B9%A8%EC%A7%80%EB%8A%94+%EC%A7%80%EC%A0%90%EC%9D%84+%EC%B0%BE%EC%8A%B5%EB%8B%88%EB%8B%A4;%EC%9E%AC%ED%98%84+%E2%86%92+%EC%9B%90%EC%9D%B8+%EB%B6%84%EC%84%9D+%E2%86%92+%EA%B0%9C%EC%84%A0+%E2%86%92+%ED%9A%8C%EA%B7%80+%ED%85%8C%EC%8A%A4%ED%8A%B8;AI%EB%8A%94+%EC%B4%88%EC%95%88%EB%A7%8C%2C+%ED%99%95%EC%A0%95%EC%9D%80+%EC%82%AC%EB%9E%8C%EC%9D%B4" alt="typing" />
+<img src="https://raw.githubusercontent.com/Yooch2/Yooch2/main/assets/header.svg" width="100%" alt="Changhee Yoo" />
 
 <br/>
 
