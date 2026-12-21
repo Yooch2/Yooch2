@@ -199,6 +199,11 @@
 | [m4-1-linux-permissions](https://github.com/Yooch2/m4-1-linux-permissions) | 리눅스 계정·그룹과 파일 권한 점검 |
 | [m4-2-server-lockdown](https://github.com/Yooch2/m4-2-server-lockdown) | SSH 포트 변경, 방화벽, 역할 계정, 디렉토리 권한 문단속 |
 | [m4-3-server-monitoring](https://github.com/Yooch2/m4-3-server-monitoring) | 서버가 스스로 상태를 점검하게 만든 셸 스크립트 — 프로세스·포트·방화벽·자원 점검, cron 자동 실행, 로그 회전 |
+| [m4-4-failure-analysis](https://github.com/Yooch2/m4-4-failure-analysis) | 메모리 누수·CPU 과점유·교착상태 세 가지 장애를 관제 데이터와 로그를 근거로 분석한 리포트 |
+| [m5-1-mini-redis](https://github.com/Yooch2/m5-1-mini-redis) | 이중 연결 리스트·해시맵·최소 힙을 직접 구현한 메모리 키-값 저장소 (표준 라이브러리만) |
+| [m5-2-ttl-lru-cache](https://github.com/Yooch2/m5-2-ttl-lru-cache) | m5-1에 메모리 상한(LRU)과 만료 시간(TTL)을 더한 명령행 저장소 |
+| [m5-3-mini-git](https://github.com/Yooch2/m5-3-mini-git) | 커밋 그래프(DAG)와 역색인, 정렬 알고리즘을 직접 구현한 CLI Mini Git |
+| [m6-1-cafe-order-db](https://github.com/Yooch2/m6-1-cafe-order-db) | 카페 주문 관리 관계형 DB 설계 — ERD, 스키마, 샘플 데이터, 업무 질문 SQL (SQLite) |
 | [codyssey-mission3](https://github.com/Yooch2/codyssey-mission3) | MAC 연산 기반 Mini NPU 시뮬레이터 — 행렬 연산 방식별 성능 비교 |
 | [codyssey-mission2](https://github.com/Yooch2/codyssey-mission2) | 콘솔 퀴즈 게임 — 객체 지향 설계, 입력 검증, JSON 상태 저장 |
 | [mission1](https://github.com/Yooch2/mission1) | Docker 개발 환경 실습 — nginx 컨테이너, 포트 매핑, 바인드 마운트와 볼륨 |
