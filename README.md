@@ -183,7 +183,9 @@
 
 ---
 
-## 🌱 학습 기록 — 코디세이 AI/SW 도구학습
+## 🌱 학습 기록
+
+### 코디세이 AI/SW 도구학습
 
 6개월 과정에서 미션별로 만들고 기록한 것들입니다.
 
@@ -200,6 +202,12 @@
 | [codyssey-mission3](https://github.com/Yooch2/codyssey-mission3) | MAC 연산 기반 Mini NPU 시뮬레이터 — 행렬 연산 방식별 성능 비교 |
 | [codyssey-mission2](https://github.com/Yooch2/codyssey-mission2) | 콘솔 퀴즈 게임 — 객체 지향 설계, 입력 검증, JSON 상태 저장 |
 | [mission1](https://github.com/Yooch2/mission1) | Docker 개발 환경 실습 — nginx 컨테이너, 포트 매핑, 바인드 마운트와 볼륨 |
+
+### 수업 실습
+
+| 저장소 | 내용 |
+| --- | --- |
+| [aws-access-control-lab](https://github.com/Yooch2/aws-access-control-lab) | 보안 그룹·NACL·IAM·버킷 정책·KMS를 하나씩 끊고 되돌리며 무엇이 끊기면 실제로 막히는지 측정한 실험 기록 |
 
 <sub>그 전 기록 — 2023년 Java 기초와 Git 연습은 [basic1](https://github.com/Yooch2/basic1) · [basic3](https://github.com/Yooch2/basic3) · [Hello](https://github.com/Yooch2/Hello) · [branch_demo](https://github.com/Yooch2/branch_demo) · [merge-demo](https://github.com/Yooch2/merge-demo) 에 남아 있습니다 (보관 처리).</sub>
 
